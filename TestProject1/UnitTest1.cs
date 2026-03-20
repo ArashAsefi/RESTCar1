@@ -40,7 +40,7 @@ namespace TestProject1
             // Assert: Tjek at bilen ikke er null og har forventet brand
             Assert.NotNull(car);
             Assert.Equal(1, car.Id);
-            Assert.Equal("zokuki", car.Brand);
+            Assert.Equal("Volvo", car.Brand);
         }
 
 
