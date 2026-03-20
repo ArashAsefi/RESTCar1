@@ -13,7 +13,7 @@ namespace TestProject1
         public void Add_ShouldAddCarToList()
         {
             // Arrange: Opretter et CarRepoList uden data
-            var repo = new CarRepoList(false);
+            var repo = new CarRepoList(true);
 
             // Arrange: Opretter en ny bil
             var car = new Car { Brand = "Toyota", Horespower = 150 };
@@ -26,6 +26,7 @@ namespace TestProject1
             Assert.Single(repo.GetAll());
             Assert.Equal("Toyota", addedCar.Brand);
             Assert.Equal(150, addedCar.Horespower);
+            
         }
 
 
